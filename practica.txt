@@ -1,3 +1,5 @@
 Esto es una práctica para aprender los comandos de Git y cómo funcionan. 
 Este archivo es únicamente para practicar jeje.
 Agregando  la linea de nuevo por si acaso. 
+
+Reto de gemini, tengo q agregar otra linea jeje. 
