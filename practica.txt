@@ -1,0 +1,2 @@
+Esto es una práctica para aprender los comandos de Git y cómo funcionan. 
+Este archivo es únicamente para practicar jeje.
