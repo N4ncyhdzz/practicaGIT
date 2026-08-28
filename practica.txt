@@ -1,3 +1,6 @@
 Esto es una práctica para aprender los comandos de Git y cómo funcionan. 
 Este archivo es únicamente para practicar jeje.
 Agregando  la linea de nuevo por si acaso. 
+
+Quiero contar que el día de hoy 28 de Agosto de 2026 tuve una clase de vectorial y me regresé
+a mi casa para practicar los comandos de Git jeje.
